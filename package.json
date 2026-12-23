@@ -1,0 +1,23 @@
+{
+  "name": "pocket-4-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs",
+    "editor": "vite --mode editor",
+    "record": "node scripts/record.mjs"
+  },
+  "dependencies": {
+    "animejs-v4": "npm:animejs@4.5.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@animatorkit/editor": "1.2.0",
+    "animejs": "5.1.0",
+    "playwright": "1.58.2",
+    "vite": "7.3.8"
+  }
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#070809">
+    <title>DJI Osmo Pocket 4 · 掌上光影</title>
+    <link rel="icon" href="/dji.svg">
+    <link rel="preload" as="image" href="/matterhorn.webp">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <main id="story">
+      <div id="stage">
+        <div class="haze" aria-hidden="true"></div>
+        <canvas aria-label="Osmo Pocket 4 三维交互展示"></canvas>
+        <div id="landscape"><img src="/matterhorn.webp" alt="暮色中的马特洪峰，Ilia Bronskiy 摄"></div>
+        <header>
+          <button class="brand" data-go="0" aria-label="DJI Osmo Pocket 4，返回开场">
+            <img src="/dji.svg" alt="DJI"><span>Osmo Pocket 4</span>
+          </button>
+          <nav aria-label="章节">
+            <button data-go="0" aria-current="step">概览</button>
+            <button data-go="1">机身</button>
+            <button data-go="2">镜头</button>
+            <button data-go="3">结构</button>
+            <button data-go="4">影像</button>
+            <button data-go="5">终章</button>
+          </nav>
+          <div class="actions">
+            <button class="tour" aria-pressed="false">
+              <svg width="15" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path class="play" d="M4 2.6a.7.7 0 0 1 1-.64l9 5.4c.5.32.5.96 0 1.28l-9 5.4a.7.7 0 0 1-1-.64z"/>
+                <path class="pause" d="M3 2h3.5v12H3zm6.5 0H13v12H9.5z"/>
+              </svg><span>自动播放</span>
+            </button>
+            <button class="menu" aria-label="切换章节菜单" aria-expanded="false"><i></i><i></i></button>
+          </div>
+        </header>
+        <div id="captions">
+          <section class="opening" aria-label="概览">
+            <div class="tag"><i></i>口袋云台相机</div>
+            <h1><span>Osmo</span> <span>Pocket 4</span></h1>
+            <p>随身一握，自在运镜。</p>
+          </section>
+          <section class="body" aria-hidden="true">
+            <div class="tag"><i></i>三轴机械增稳</div>
+            <h2>脚步向前。<br>画面安稳。</h2>
+            <p>转动触控屏，横竖随心。<br>从街角到山间，跟着脚步取景。</p>
+          </section>
+          <section class="macro" aria-hidden="true">
+            <div class="tag"><i></i>精密光学</div>
+            <h2>光，<br>在此聚焦。</h2>
+            <p>让远山的轮廓，<br>从柔和的暮色里浮现。</p>
+          </section>
+          <section class="exploded" aria-hidden="true">
+            <div class="tag"><i></i>光学结构示意</div>
+            <h2>一束光的旅程。</h2>
+          </section>
+          <section class="imaging" aria-hidden="true">
+            <div class="tag"><i></i>光影与色彩</div>
+            <h2>暮色有层次。</h2>
+            <p>马特洪峰 · Ilia Bronskiy 摄<br>意境示例，非本机实拍</p>
+          </section>
+          <section class="finale" aria-hidden="true">
+            <h2>DJI Osmo Pocket 4</h2>
+            <p>把电影感，放进口袋。</p>
+          </section>
+        </div>
+        <svg id="leaders" aria-hidden="true">
+          <g><path/><circle r="3"/><text>镜头前框</text></g>
+          <g><path/><circle r="3"/><text>镀膜镜片</text></g>
+          <g><path/><circle r="3"/><text>光阑</text></g>
+          <g><path/><circle r="3"/><text>传感器</text></g>
+        </svg>
+        <footer>
+          <button id="step"><span class="arrow"><svg viewBox="0 0 22 22" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M11 2v17m-7-7 7 7 7-7"/></svg></span><span>向下滚动探索</span></button>
+          <div class="index">
+            <output>01</output><div class="track"><i></i></div><span>06</span>
+          </div>
+        </footer>
+        <div id="fallback" hidden>当前浏览器无法显示 3D，仍可切换章节阅读。</div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
