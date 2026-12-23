@@ -15,6 +15,20 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Local recordings, screenshots and verification reports
+*.mp4
+*.webm
+*.mov
+*.png
+*.jpg
+*.jpeg
+tmp/
+screenshots/
+test-results/
+playwright-report/
+.playwright-cli/
+WORKLOG.md
+
 # Environment
 .env
 .env.*
